@@ -5,7 +5,7 @@
 - 🌱 Atualmente estudando e me aperfeiçoando em tecnologias back-end;
 - 📘 Fazendo minha graduação em Ciência da Computação pela UFRRJ;
 - 📜 Me aventurando em .NET e MongoDB;
-- 💻 Tecnologias favoritas: C#, .NET, JAVA;
+- 💻 Tecnologias favoritas: C#, .NET;
 - 📫 Contate-me pelo e-mail: laridsantoslima@gmail.com;
 - 😄 Meus pronomes: ela/dela;
 - ⚡ Fato curioso: _Gosto de refrigerante sem gás!_
