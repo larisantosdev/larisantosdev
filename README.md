@@ -8,6 +8,9 @@
 - 💻 Tecnologias favoritas: Python, C;
 - 📫 Contate-me pelo e-mail: laridsantoslima@gmail.com;
 - 😄 Meus pronomes: ela/dela;
+- 📓 Tenho um Notion onde compartilho tudo o que estou estudando ou já estudei,
+<br>possui artigos e outras coisas que podem ajudar a comunidade:
+<a href="https://app.notion.com/p/Carreira-Dev-c5145757be6643dba213544c76b74d20?source=copy_link"> Notion Larissa </a>
 - ⚡ Fato curioso: _Gosto de refrigerante sem gás!_
 
 ## Minhas Skills👩🏻‍💻
