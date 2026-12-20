@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-- 🌱 Atualmente estudando e me aperfeiçoando em tecnologias back-end;
+- 🌱 Atualmente estudando e me aperfeiçoando em ciência de dados;
 - 📘 Fazendo minha graduação em Ciência da Computação pela UFRRJ;
 - 📜 Me aventurando em R;
 - 💻 Tecnologias favoritas: Python, C;
